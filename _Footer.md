@@ -1,1 +1,1 @@
-&copy;
+&copy; BSA 2020
