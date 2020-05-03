@@ -1,1 +1,1 @@
-&copy; BSA 2020
+&copy; BSA 2020, Oleksandr Hrytsiuk
